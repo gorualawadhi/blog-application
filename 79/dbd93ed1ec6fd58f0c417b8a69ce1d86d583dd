@@ -1,0 +1,19 @@
+README.md
+  s_26e17972eeeefa::t_f7eb74e48c00eb 3-5,10-17,20-25,39,42-43,54-55,58,65,68-71,76,78-82,84-87,90-92,95-98,101-103,107-128,131-137,139,144-145,151-158,160,165-175,181,195,205,210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "79dbd93ed1ec6fd58f0c417b8a69ce1d86d583dd",
+  "prompts": {},
+  "sessions": {
+    "s_26e17972eeeefa": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "aa4eeac2-19f1-4213-990c-04626910a452",
+        "model": "auto-smart"
+      },
+      "human_author": "gaurav.kumar2 <gaurav.kumar2@telekom-digital.com>"
+    }
+  }
+}
