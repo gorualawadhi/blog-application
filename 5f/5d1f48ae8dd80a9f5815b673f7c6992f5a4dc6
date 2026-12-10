@@ -1,0 +1,100 @@
+.gitignore
+  h_5fcc86660ac053 1-22
+blog-app/.gitattributes
+  h_5fcc86660ac053 1-2
+blog-app/.gitignore
+  h_5fcc86660ac053 1-33
+blog-app/.mvn/wrapper/maven-wrapper.properties
+  h_5fcc86660ac053 1-3
+blog-app/Dockerfile
+  h_5fcc86660ac053 1-5
+blog-app/mvnw
+  h_5fcc86660ac053 1-295
+blog-app/mvnw.cmd
+  h_5fcc86660ac053 1-189
+blog-app/pom.xml
+  h_5fcc86660ac053 1-113
+blog-app/src/main/java/com/telekom/blog_app/BlogAppApplication.java
+  h_5fcc86660ac053 1-13
+blog-app/src/main/java/com/telekom/blog_app/controller/BlogController.java
+  h_5fcc86660ac053 1-59
+blog-app/src/main/java/com/telekom/blog_app/dto/CreateBlogRequest.java
+  h_5fcc86660ac053 1-17
+blog-app/src/main/java/com/telekom/blog_app/dto/UpdateBlogRequest.java
+  h_5fcc86660ac053 1-17
+blog-app/src/main/java/com/telekom/blog_app/entity/Blog.java
+  h_5fcc86660ac053 1-36
+blog-app/src/main/java/com/telekom/blog_app/exception/ApiError.java
+  h_5fcc86660ac053 1-14
+blog-app/src/main/java/com/telekom/blog_app/exception/BlogNotFoundException.java
+  h_5fcc86660ac053 1-7
+blog-app/src/main/java/com/telekom/blog_app/exception/GlobalExceptionHandler.java
+  h_5fcc86660ac053 1-60
+blog-app/src/main/java/com/telekom/blog_app/repository/BlogRepository.java
+  h_5fcc86660ac053 1-9
+blog-app/src/main/java/com/telekom/blog_app/service/BlogService.java
+  h_5fcc86660ac053 1-49
+blog-app/src/main/resources/application.properties
+  h_5fcc86660ac053 1-9
+blog-app/src/test/java/com/telekom/blog_app/BlogAppApplicationTests.java
+  h_5fcc86660ac053 1-13
+comment/.gitattributes
+  h_5fcc86660ac053 1-2
+comment/.gitignore
+  h_5fcc86660ac053 1-33
+comment/.mvn/wrapper/maven-wrapper.properties
+  h_5fcc86660ac053 1-3
+comment/Dockerfile
+  h_5fcc86660ac053 1-5
+comment/mvnw
+  h_5fcc86660ac053 1-295
+comment/mvnw.cmd
+  h_5fcc86660ac053 1-189
+comment/pom.xml
+  h_5fcc86660ac053 1-118
+comment/src/main/java/com/telekom/comment/CommentApplication.java
+  h_5fcc86660ac053 1-13
+comment/src/main/java/com/telekom/comment/controller/CommentController.java
+  h_5fcc86660ac053 1-84
+comment/src/main/java/com/telekom/comment/dto/CreateCommentRequest.java
+  h_5fcc86660ac053 1-16
+comment/src/main/java/com/telekom/comment/dto/UpdateCommentRequest.java
+  h_5fcc86660ac053 1-12
+comment/src/main/java/com/telekom/comment/entity/Comment.java
+  h_5fcc86660ac053 1-36
+comment/src/main/java/com/telekom/comment/exception/ApiError.java
+  h_5fcc86660ac053 1-14
+comment/src/main/java/com/telekom/comment/exception/CommentNotFoundException.java
+  h_5fcc86660ac053 1-7
+comment/src/main/java/com/telekom/comment/exception/GlobalExceptionHandler.java
+  h_5fcc86660ac053 1-60
+comment/src/main/java/com/telekom/comment/repository/CommentRepository.java
+  h_5fcc86660ac053 1-11
+comment/src/main/java/com/telekom/comment/service/CommentService.java
+  h_5fcc86660ac053 1-64
+comment/src/main/resources/application.properties
+  h_5fcc86660ac053 1-9
+comment/src/test/java/com/telekom/comment/CommentApplicationTests.java
+  h_5fcc86660ac053 1-13
+kubernetes/blog-deployment.yaml
+  h_5fcc86660ac053 1-21
+kubernetes/blog-service.yaml
+  h_5fcc86660ac053 1-13
+kubernetes/comment-deployment.yaml
+  h_5fcc86660ac053 1-21
+kubernetes/comment-service.yaml
+  h_5fcc86660ac053 1-13
+kubernetes/namespace.yml
+  h_5fcc86660ac053 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5f5d1f48ae8dd80a9f5815b673f7c6992f5a4dc6",
+  "prompts": {},
+  "humans": {
+    "h_5fcc86660ac053": {
+      "author": "gaurav.kumar2 <gaurav.kumar2@telekom-digital.com>"
+    }
+  }
+}
