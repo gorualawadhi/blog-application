@@ -1,0 +1,58 @@
+reaction/src/main/java/com/telekom/reaction/entity/Reaction.java
+  h_5fcc86660ac053 1-66
+reaction/src/main/java/com/telekom/reaction/service/ReactionService.java
+  h_5fcc86660ac053 1-136
+reaction/src/main/java/com/telekom/reaction/dto/CreateReactionRequest.java
+  h_5fcc86660ac053 1-24
+reaction/src/main/java/com/telekom/reaction/config/RestClientConfig.java
+  h_5fcc86660ac053 1-19
+reaction/src/main/java/com/telekom/reaction/exception/ApiError.java
+  h_5fcc86660ac053 1-13
+reaction/src/main/java/com/telekom/reaction/dto/ReactionResponse.java
+  h_5fcc86660ac053 1-15
+reaction/src/main/java/com/telekom/reaction/exception/DuplicateReactionException.java
+  h_5fcc86660ac053 1-8
+reaction/src/main/java/com/telekom/reaction/exception/UserServiceUnavailableException.java
+  h_5fcc86660ac053 1-8
+reaction/src/main/java/com/telekom/reaction/repository/ReactionRepository.java
+  h_5fcc86660ac053 1-30
+reaction/src/main/java/com/telekom/reaction/controller/ReactionController.java
+  h_5fcc86660ac053 1-73
+reaction/src/main/java/com/telekom/reaction/exception/UserNotFoundException.java
+  h_5fcc86660ac053 1-8
+reaction/src/main/java/com/telekom/reaction/dto/UpdateReactionRequest.java
+  h_5fcc86660ac053 1-11
+reaction/src/main/java/com/telekom/reaction/entity/TargetType.java
+  h_5fcc86660ac053 1-6
+reaction/src/main/java/com/telekom/reaction/exception/GlobalExceptionHandler.java
+  h_5fcc86660ac053 1-157
+reaction/src/main/java/com/telekom/reaction/exception/ReactionNotFoundException.java
+  h_5fcc86660ac053 1-8
+reaction/src/main/resources/application.properties
+  s_26e17972eeeefa::t_52dc6ef15a4035 10-12
+reaction/src/main/java/com/telekom/reaction/entity/ReactionType.java
+  h_5fcc86660ac053 1-10
+reaction/src/main/java/com/telekom/reaction/service/UserValidator.java
+  h_5fcc86660ac053 1-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f68a19d255115ae952e7141cb8fae9795a90e2cf",
+  "prompts": {},
+  "humans": {
+    "h_5fcc86660ac053": {
+      "author": "gaurav.kumar2 <gaurav.kumar2@telekom-digital.com>"
+    }
+  },
+  "sessions": {
+    "s_26e17972eeeefa": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "aa4eeac2-19f1-4213-990c-04626910a452",
+        "model": "auto-smart"
+      },
+      "human_author": "gaurav.kumar2 <gaurav.kumar2@telekom-digital.com>"
+    }
+  }
+}
