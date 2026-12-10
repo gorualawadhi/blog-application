@@ -20,6 +20,7 @@ public class BlogService {
 
     public Blog createBlog(CreateBlogRequest request) {
         Blog blog = new Blog();
+        blog.setUserId(request.getUserId());
         blog.setTitle(request.getTitle());
         blog.setContent(request.getContent());
         return blogRepository.save(blog);
@@ -36,6 +37,7 @@ public class BlogService {
 
     public Blog updateBlog(Long id, UpdateBlogRequest updatedBlog) {
         Blog blog = getBlogById(id);
+        blog.setUserId(updatedBlog.getUserId());
         blog.setTitle(updatedBlog.getTitle());
         blog.setContent(updatedBlog.getContent());
 

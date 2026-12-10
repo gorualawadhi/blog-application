@@ -17,8 +17,8 @@ import lombok.Setter;
 
 @Entity
 @Table(
-        name = "users",
-        uniqueConstraints = @UniqueConstraint(columnNames = {"email"})
+    name = "users",
+    uniqueConstraints = @UniqueConstraint(columnNames = {"email"})
 )
 @Getter
 @Setter

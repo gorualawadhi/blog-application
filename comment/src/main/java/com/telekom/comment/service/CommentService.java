@@ -21,6 +21,7 @@ public class CommentService {
     public Comment createComment(CreateCommentRequest request) {
 
         Comment comment = new Comment();
+        comment.setUserId(request.getUserId());
         comment.setBlogId(request.getBlogId());
         comment.setContent(request.getContent());
 
@@ -49,6 +50,7 @@ public class CommentService {
 
         Comment comment = getCommentById(id);
 
+        comment.setUserId(request.getUserId());
         comment.setContent(request.getContent());
 
         return commentRepository.save(comment);

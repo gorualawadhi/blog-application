@@ -27,6 +27,9 @@ public class Blog {
     @Column(nullable = false)
     private String content;
 
+    @Column(nullable = false)
+    private Long userId;
+
     private LocalDateTime createdAt;
 
     @PrePersist

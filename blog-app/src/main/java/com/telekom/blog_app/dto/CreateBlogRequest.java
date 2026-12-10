@@ -1,5 +1,7 @@
 package com.telekom.blog_app.dto;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.Size;
 import lombok.Getter;
 import lombok.Setter;
@@ -14,4 +16,8 @@ public class CreateBlogRequest {
     
     @NotBlank(message = "Content is required")
     private String content;
+
+    @NotNull(message = "User ID cannot be null")
+    @Positive(message = "User ID must be a greater than 0")
+    private Long userId;
 }
