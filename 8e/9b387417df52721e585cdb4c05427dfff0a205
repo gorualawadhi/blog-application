@@ -1,0 +1,19 @@
+README.md
+  s_26e17972eeeefa::t_1583474082e670 1-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8e9b387417df52721e585cdb4c05427dfff0a205",
+  "prompts": {},
+  "sessions": {
+    "s_26e17972eeeefa": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "aa4eeac2-19f1-4213-990c-04626910a452",
+        "model": "auto-smart"
+      },
+      "human_author": "gaurav.kumar2 <gaurav.kumar2@telekom-digital.com>"
+    }
+  }
+}
